@@ -34,9 +34,19 @@ Students repeat the same prompts again and again: summarize notes, prepare for e
 
 ## 🗂️ Repo structure
 
-- `README.md`: this file
-- `LICENSE`: MIT license
-- `notes-summary/SKILL.md`: instructions for the notes summary skill
+```
+student-ai-skills/
+├── notes-summary/
+│   └── SKILL.md
+├── LICENSE
+└── README.md
+```
+
+| Path | Purpose |
+|------|---------|
+| `notes-summary/SKILL.md` | Instructions for the notes summary skill |
+| `LICENSE` | MIT license |
+| `README.md` | This file |
 
 ## 🤝 Contributing
 
