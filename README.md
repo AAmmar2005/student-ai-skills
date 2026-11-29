@@ -21,8 +21,8 @@ Students repeat the same prompts again and again: summarize notes, prepare for e
 
 | Skill | What it does | Example |
 |-------|--------------|---------|
-| 📝 **[notes-summary](./notes-summary)** | Turns class notes into a short summary, key terms and likely exam questions | [See example](./examples/notes-summary-example.md) |
-| 💼 **[linkedin-post](./linkedin-post)** | Turns notes, a project, a blog or an achievement into a LinkedIn post with 3 hooks, hashtags, a call to action, and gap and AI-line checks | [See example](./examples/linkedin-post-example.md) |
+| 📝 **[notes-summary](./notes-summary)** | Turns class notes into a short summary, key terms and likely exam questions | [See example](./notes-summary/examples/notes-summary-example.md) |
+| 💼 **[linkedin-post](./linkedin-post)** | Turns notes, a project, a blog or an achievement into a LinkedIn post with 3 hooks, hashtags, a call to action, and gap and AI-line checks | [See example](./linkedin-post/examples/linkedin-post-example.md) |
 
 ## 🚀 How to use
 
@@ -37,23 +37,26 @@ Students repeat the same prompts again and again: summarize notes, prepare for e
 - **No made-up facts:** missing details are marked as gaps, not guessed.
 - **Natural writing:** the LinkedIn skill flags lines that sound like AI.
 - **You stay in control:** it asks for your language and tone first.
-- **Real examples:** every skill has an input and output example.
+- **Real examples:** every skill has an input and output example inside its own folder.
 
 ## 🗂️ Repo structure
 
 ```
 student-ai-skills/
-├── notes-summary/
-│   └── SKILL.md
 ├── linkedin-post/
+│   ├── examples/
+│   │   └── linkedin-post-example.md
 │   └── SKILL.md
-├── examples/
-│   ├── notes-summary-example.md
-│   └── linkedin-post-example.md
+├── notes-summary/
+│   ├── examples/
+│   │   └── notes-summary-example.md
+│   └── SKILL.md
 ├── CONTRIBUTING.md
 ├── LICENSE
 └── README.md
 ```
+
+Each skill lives in its own folder with its `SKILL.md` and an `examples/` folder, so you can copy one skill and take its example with it.
 
 ## 🤝 Contributing
 
