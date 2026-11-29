@@ -6,7 +6,7 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Made for: Claude](https://img.shields.io/badge/Made%20for-Claude-blueviolet)
-![Skills](https://img.shields.io/badge/Skills-1-blue)
+![Skills](https://img.shields.io/badge/Skills-2-blue)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
 </div>
@@ -15,22 +15,29 @@
 
 ## 📖 About
 
-Students repeat the same prompts again and again: summarize notes, prepare for exams, write posts. This repo turns those repeated jobs into **skills**: small text files with clear steps that Claude follows. Write the instructions once, then reuse them whenever you need.
+Students repeat the same prompts again and again: summarize notes, prepare for exams, write posts. This repo turns those repeated jobs into **skills**: small text files with clear steps that Claude follows. Write the instructions once, then reuse them whenever you need. It saves time and gives consistent results.
 
 ## 🧰 Skills
 
-| Skill | What it does | Folder |
-|-------|--------------|--------|
-| 📝 **notes-summary** | Turns class notes into a short summary, key terms and likely exam questions | [`notes-summary`](./notes-summary) |
-| 💼 **linkedin-post** | Coming soon | 🚧 |
+| Skill | What it does | Example |
+|-------|--------------|---------|
+| 📝 **[notes-summary](./notes-summary)** | Turns class notes into a short summary, key terms and likely exam questions | [See example](./examples/notes-summary-example.md) |
+| 💼 **[linkedin-post](./linkedin-post)** | Turns notes, a project, a blog or an achievement into a LinkedIn post with 3 hooks, hashtags, a call to action, and gap and AI-line checks | [See example](./examples/linkedin-post-example.md) |
 
 ## 🚀 How to use
 
-1. 📂 Open the skill folder you want (for example `notes-summary`).
+1. 📂 Open the skill folder you want (for example `linkedin-post`).
 2. 📄 Open the `SKILL.md` file and copy all of its text.
 3. 💬 Start a new chat in Claude and paste the text.
-4. 📋 Paste your notes or assignment text below it.
+4. 📋 Paste your notes, project details or article below it.
 5. ✅ Send, and Claude will follow the skill steps.
+
+## ✨ Why these skills are different
+
+- **No made-up facts:** missing details are marked as gaps, not guessed.
+- **Natural writing:** the LinkedIn skill flags lines that sound like AI.
+- **You stay in control:** it asks for your language and tone first.
+- **Real examples:** every skill has an input and output example.
 
 ## 🗂️ Repo structure
 
@@ -38,19 +45,19 @@ Students repeat the same prompts again and again: summarize notes, prepare for e
 student-ai-skills/
 ├── notes-summary/
 │   └── SKILL.md
+├── linkedin-post/
+│   └── SKILL.md
+├── examples/
+│   ├── notes-summary-example.md
+│   └── linkedin-post-example.md
+├── CONTRIBUTING.md
 ├── LICENSE
 └── README.md
 ```
 
-| Path | Purpose |
-|------|---------|
-| `notes-summary/SKILL.md` | Instructions for the notes summary skill |
-| `LICENSE` | MIT license |
-| `README.md` | This file |
-
 ## 🤝 Contributing
 
-Have an idea for a new study skill? Open an issue or send a pull request. Keep each skill in its own folder with a `SKILL.md` file.
+Have an idea for a new study skill? Read [CONTRIBUTING.md](./CONTRIBUTING.md), then open an issue or send a pull request.
 
 ## 📜 License
 
